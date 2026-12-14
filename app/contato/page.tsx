@@ -5,6 +5,7 @@ import { motion } from 'framer-motion';
 import { Phone, MapPin, Clock, Instagram, Send, AlertCircle, CheckCircle2 } from 'lucide-react';
 import Image from 'next/image';
 import Link from 'next/link';
+import BusinessHours from '@/components/BusinessHours';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
@@ -215,8 +216,7 @@ export default function Contato() {
     {
       icon: Clock,
       title: 'Horário de Atendimento',
-      content: 'Segunda a sexta',
-      content2: '8h–12h | 13h30–18h'
+      content: <BusinessHours />
     },
     {
       icon: Instagram,

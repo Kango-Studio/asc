@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Phone, Mail, Clock, Instagram } from "lucide-react";
 import { FaWhatsapp } from "react-icons/fa6";
+import BusinessHours from "./BusinessHours";
 import CampaignBadge from "./CampaignBadge";
 
 export default function Footer() {
@@ -61,7 +62,10 @@ export default function Footer() {
               <li className="flex items-center gap-2"><FaWhatsapp className="h-5 w-5 shrink-0 text-[#9AE6B4]" /> (51) 3667-1096</li>
               <li className="flex items-center gap-2"><Phone className="h-5 w-5 shrink-0 text-[#9AE6B4]" /> (51) 98011-1096</li>
               <li className="flex items-center gap-2"><Mail className="h-5 w-5 shrink-0 text-[#9AE6B4]" /> <a href="mailto:atendimento@asccontabilidade.srv.br" className="min-w-0 [overflow-wrap:anywhere] hover:text-white">atendimento@asccontabilidade.srv.br</a></li>
-              <li className="flex items-center gap-2"><Clock className="h-5 w-5 shrink-0 text-[#9AE6B4]" /> Seg–Sex: 8h–12h | 13h30–18h</li>
+              <li className="flex items-start gap-2">
+                <Clock className="mt-0.5 h-5 w-5 shrink-0 text-[#9AE6B4]" />
+                <BusinessHours />
+              </li>
               <li className="flex items-center gap-2"><Instagram className="h-5 w-5 shrink-0 text-[#9AE6B4]" /> <a href="https://instagram.com/ascassessoriacontabil" target="_blank" rel="noopener noreferrer" className="min-w-0 [overflow-wrap:anywhere] hover:text-white">@ascassessoriacontabil</a></li>
             </ul>
           </div>
